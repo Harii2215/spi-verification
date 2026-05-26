@@ -1,0 +1,10 @@
+*.vcd
+*.wlf
+*.wdb
+work/
+transcript
+vsim/
+simv
+*.log
+xsim.dir/
+*.jou
