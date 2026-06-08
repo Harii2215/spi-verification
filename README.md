@@ -42,8 +42,7 @@ cd spi-slave-verification/sim
 vlog ../src/spi_slave.sv ../tb/tb_slave.sv
 ```
 
-## Repository Structure
-Created for GitHub publication on **May 26, 2026**.
+
 
 ## License
 MIT
